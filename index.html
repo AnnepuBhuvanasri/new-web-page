@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A WEB PAGE</title>
+  <style>
+    body {
+      background-color: #ffb6c1; /* baby pink */
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      color: darkviolet;
+      font-size: 3em;
+    }
+
+    h2 {
+      color: deeppink;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: darkmagenta;
+      font-weight: bold;
+    }
+
+    #hobbies ul {
+      list-style-type: square;
+      padding-left: 25px;
+      color: darkblue;
+    }
+
+    a {
+      color: darkgreen;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .color-button {
+      background-color: purple;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      margin-top: 25px;
+    }
+
+    .color-button:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BHUVANA SRI</h1>
+    <p>Hello! I’m BHUVI, learning <span class="highlight">HTML, CSS & JS</span> this holiday!</p>
+  </header>
+
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Reading</li>
+      <li>Singing</li>
+      <li>Dancing</li>
+      <li>Learning absolutely anything new</li>
+    </ul>
+  </section>
+
+  <section id="favorites">
+    <h2>Favorite Website</h2>
+    <a href="https://in.pinterest.com/pin/14496030044569993/" target="_blank">
+        a beautiful swan image i loved on pinterest
+    </a>
+  </section>
+
+  <section id="favmore">
+    <h2>ANOTHER FAV ON THIS WEBSITE</h2>
+    <a href="https://in.pinterest.com/pin/39054721768110199/" target="_blank">
+        two cute penguins i found on pinterest
+    </a>
+  </section>
+
+  <button class="color-button" id="toggleButton">Change Background Color</button>
+
+  <script>
+    const button = document.getElementById('toggleButton');
+    button.addEventListener('click', () => {
+      // Toggle the background color between baby pink and a slightly darker pink
+      if (document.body.style.backgroundColor === 'rgb(255, 153, 170)') { // #ff99aa in rgb
+        document.body.style.backgroundColor = '#ffb6c1'; // original baby pink
+      } else {
+        document.body.style.backgroundColor = '#ff99aa'; // slightly darker pink
+      }
+    });
+  </script>
+</body>
+</html>
+
